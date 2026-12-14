@@ -1,0 +1,33 @@
+{
+  "name": "search-past-demo",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Search fictional conversations with React, TypeScript and SQLite full-text search.",
+  "scripts": {
+    "demo": "bun run build && bun scripts/demo.ts",
+    "build-index": "bun scripts/build-index.ts",
+    "dev": "concurrently -k -n api,web -c blue,magenta \"bun --watch server/index.ts\" \"vite --config web/vite.config.ts\"",
+    "dev:api": "bun --watch server/index.ts",
+    "dev:web": "vite --config web/vite.config.ts",
+    "build": "vite build --config web/vite.config.ts",
+    "start": "bun server/index.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "bun test tests"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "@types/bun": "^1.2.16",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "concurrently": "^9.2.0",
+    "tailwindcss": "^4.1.11",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.4"
+  }
+}

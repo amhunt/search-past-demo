@@ -1,0 +1,14 @@
+# Private data: never commit the iMessage databases or anything derived from them
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.*
